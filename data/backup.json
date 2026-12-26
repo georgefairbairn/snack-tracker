@@ -1,15 +1,15 @@
 {
   "2026-08-09": {
-    "george": "red",
-    "izzy": "red"
+    "izzy": "red",
+    "george": "red"
   },
   "2026-08-10": {
     "george": "red",
     "izzy": "yellow"
   },
   "2026-08-11": {
-    "george": "green",
-    "izzy": "green"
+    "izzy": "green",
+    "george": "green"
   },
   "2026-08-12": {
     "george": "green",
@@ -20,36 +20,36 @@
     "george": "red"
   },
   "2026-08-14": {
-    "george": "red",
-    "izzy": "green"
+    "izzy": "green",
+    "george": "red"
   },
   "2026-08-15": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   },
   "2026-08-16": {
     "izzy": "yellow",
     "george": "yellow"
   },
   "2026-08-17": {
-    "izzy": "green",
-    "george": "green"
-  },
-  "2026-08-18": {
     "george": "green",
     "izzy": "green"
   },
+  "2026-08-18": {
+    "izzy": "green",
+    "george": "green"
+  },
   "2026-08-19": {
-    "izzy": "yellow",
-    "george": "yellow"
+    "george": "yellow",
+    "izzy": "yellow"
   },
   "2026-08-20": {
     "izzy": "green",
     "george": "green"
   },
   "2026-08-21": {
-    "george": "red",
-    "izzy": "red"
+    "izzy": "red",
+    "george": "red"
   },
   "2026-08-22": {
     "izzy": "red",
@@ -59,8 +59,8 @@
     "george": "green"
   },
   "2026-08-24": {
-    "george": "green",
-    "izzy": "green"
+    "izzy": "green",
+    "george": "green"
   },
   "2026-08-25": {
     "izzy": "red",
@@ -91,64 +91,64 @@
     "izzy": "red"
   },
   "2026-09-01": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   },
   "2026-09-02": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   },
   "2026-09-03": {
     "george": "red",
     "izzy": "red"
   },
   "2026-09-04": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   },
   "2026-09-05": {
     "george": "red",
     "izzy": "red"
   },
   "2026-09-06": {
-    "george": "red",
-    "izzy": "red"
+    "izzy": "red",
+    "george": "red"
   },
   "2026-09-07": {
     "george": "red",
     "izzy": "red"
   },
   "2026-09-08": {
-    "george": "red",
-    "izzy": "red"
+    "izzy": "red",
+    "george": "red"
   },
   "2026-09-09": {
-    "george": "green",
-    "izzy": "green"
+    "izzy": "green",
+    "george": "green"
   },
   "2026-09-10": {
-    "george": "green",
-    "izzy": "green"
+    "izzy": "green",
+    "george": "green"
   },
   "2026-09-11": {
-    "george": "red",
-    "izzy": "red"
+    "izzy": "red",
+    "george": "red"
   },
   "2026-09-12": {
     "george": "red",
     "izzy": "red"
   },
   "2026-09-13": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   },
   "2026-09-14": {
     "izzy": "green",
     "george": "yellow"
   },
   "2026-09-15": {
-    "izzy": "green",
-    "george": "green"
+    "george": "green",
+    "izzy": "green"
   },
   "2026-09-16": {
     "izzy": "green",
@@ -175,8 +175,8 @@
     "izzy": "green"
   },
   "2026-09-24": {
-    "george": "yellow",
-    "izzy": "yellow"
+    "izzy": "yellow",
+    "george": "yellow"
   },
   "2026-09-25": {
     "izzy": "green",
@@ -191,14 +191,14 @@
     "george": "yellow"
   },
   "2026-09-29": {
-    "izzy": "green",
-    "george": "green"
+    "george": "green",
+    "izzy": "green"
   },
   "2026-09-30": {
     "izzy": "green"
   },
   "2026-11-01": {
-    "izzy": "red",
-    "george": "red"
+    "george": "red",
+    "izzy": "red"
   }
 }
